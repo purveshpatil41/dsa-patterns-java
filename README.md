@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0560-subarray-sum-equals-k) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## String
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0048-rotate-image) |
+| [0560-subarray-sum-equals-k](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -25,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0048-rotate-image) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
