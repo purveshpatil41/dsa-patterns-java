@@ -1,4 +1,4 @@
-import java.lang.Math;
+
 class Solution {
     public boolean checkValidGrid(int[][] grid) {
         int n = grid.length;
