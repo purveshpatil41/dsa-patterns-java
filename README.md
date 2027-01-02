@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0015-3sum) |
 | [0048-rotate-image](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0048-rotate-image) |
 | [0560-subarray-sum-equals-k](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0560-subarray-sum-equals-k) |
+| [2596-check-knight-tour-configuration](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/2596-check-knight-tour-configuration) |
 ## Math
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0048-rotate-image) |
+| [2596-check-knight-tour-configuration](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/2596-check-knight-tour-configuration) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -40,4 +42,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/0015-3sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/2596-check-knight-tour-configuration) |
+## Simulation
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/purveshpatil41/dsa-patterns-java/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
